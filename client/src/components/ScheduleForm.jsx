@@ -117,11 +117,14 @@ const ScheduleForm = ({
         </div>
 
         {/* Time Input */}
-        
+
         <div className="flex-1 min-w-[120px]">
           <label className="block text-xs font-semibold uppercase text-gray-500 mb-1">
             <i className="fas fa-clock mr-1"></i> Start Time
           </label>
+           <p className="text-[0.6rem] text-gray-400  ml-[5px] absolute">
+            8:00 AM to 11:00 PM 
+          </p>
           <input
             type="time"
             value={selectedHour}
@@ -134,6 +137,7 @@ const ScheduleForm = ({
             <i className="fas fa-info-circle mr-1"></i>
             Interview duration: 2 hours
           </p>
+         
         </div>
 
         {/* Submit Button */}
