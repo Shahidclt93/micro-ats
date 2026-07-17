@@ -42,7 +42,7 @@ const ScheduleForm = ({
       return;
     }
 
-    // Convert to UTC - backend will automatically add 2 hours
+    // Convert to UTC 
     const startUtc = startLocal.toISOString();
 
     await dispatch(
@@ -146,11 +146,9 @@ const ScheduleForm = ({
           disabled={loading}
           className="bg-blue-950 hover:bg-blue-900 text-white font-semibold px-6 py-2.5 rounded-md flex items-center gap-2 transition shadow-md shadow-blue-200 disabled:opacity-60 disabled:cursor-not-allowed"
         >
-          {loading ? (
+          {loading && (
             <i className="fas fa-spinner fa-spin"></i>
-          ) : (
-            <i className="fas fa-plus-circle"></i>
-          )}
+          ) }
           {loading ? "Booking..." : "Schedule Interview"}
         </button>
       </div>

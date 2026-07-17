@@ -42,7 +42,7 @@ const Dashboard = ({ interviewers, candidates }) => {
         {/* Header */}
         <div className="flex justify-between items-center mb-6">
           <h1 className="text-3xl font-bold text-gray-800 flex items-center gap-3">
-            <i className="fas fa-calendar-check text-blue-600"></i>
+            <i className="fas fa-calendar-check text-blue-900"></i>
             Micro-ATS : Smart Interview Scheduler
           </h1>
           
