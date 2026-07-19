@@ -2,7 +2,7 @@ import React from 'react';
 import { useAppDispatch } from '../hooks/useAppDispatch';
 import { updateInterviewStatus } from '../store/thunks/interviewThunks';
 
-const SlotCell = ({ slot, timeDisplay, startTime, endTime, isFirstRow }) => {
+const SlotCell = ({ slot, startTime, endTime }) => {
   const dispatch = useAppDispatch();
 
   if (!slot) {
@@ -38,10 +38,10 @@ const SlotCell = ({ slot, timeDisplay, startTime, endTime, isFirstRow }) => {
     : '';
 
   return (
-    <div className={`grid grid-cols-[120px_1fr] border-b border-gray-100 ${isFirstRow ? '' : ''}`}>
+    <div className={`grid grid-cols-[120px_1fr] border-b border-gray-100 `}>
       {/* Time Column */}
       <div className="p-2 text-xs font-medium text-gray-600 border-r border-gray-100 flex items-center justify-center bg-white">
-        {isFirstRow ? timeRange : ''}
+        { timeRange }
       </div>
       
       {/* Interview Details Column */}
