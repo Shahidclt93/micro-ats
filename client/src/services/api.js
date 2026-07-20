@@ -1,6 +1,8 @@
 import axios from 'axios';
 
-const API_BASE_URL =  import.meta.env.REACT_APP_API_URL || ' ttp://localhost:5000/api';
+
+console.log(import.meta.env.VITE_APP_API_URL)
+const API_BASE_URL =  import.meta.env.VITE_APP_API_URL || 'http://localhost:5000/api';
 
 const apiClient = axios.create({
   baseURL: API_BASE_URL,
